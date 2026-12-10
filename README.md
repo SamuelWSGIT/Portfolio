@@ -50,6 +50,10 @@ public/
     samuel-tech-portrait-fullstack.webp
     samuel-tech-portrait-soc.webp
     samuel-profile.webp       # Foto do perfil, otimizada para web
+    projects/                 # Capturas de demonstração dos projetos
+      gamerflow-demo.jpg
+      neon-focus-demo.jpg
+      hermex-demo.jpg
 ```
 
 ## Convenções do projeto

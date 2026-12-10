@@ -163,6 +163,7 @@ export const content = {
       items: [
         {
           name: "GamerFlow",
+          image: "/img/projects/gamerflow-demo.jpg",
           profiles: ["fullstack"],
           category: "Comunidade gamer",
           description:
@@ -173,6 +174,7 @@ export const content = {
         },
         {
           name: "NEON//FOCUS",
+          image: "/img/projects/neon-focus-demo.jpg",
           profiles: ["fullstack"],
           category: "Produtividade",
           description:
@@ -183,6 +185,7 @@ export const content = {
         },
         {
           name: "Hermex",
+          image: "/img/projects/hermex-demo.jpg",
           profiles: ["fullstack"],
           category: "Locação de veículos",
           description:
@@ -449,6 +452,7 @@ export const content = {
       items: [
         {
           name: "GamerFlow",
+          image: "/img/projects/gamerflow-demo.jpg",
           profiles: ["fullstack"],
           category: "Gaming community",
           description:
@@ -459,6 +463,7 @@ export const content = {
         },
         {
           name: "NEON//FOCUS",
+          image: "/img/projects/neon-focus-demo.jpg",
           profiles: ["fullstack"],
           category: "Productivity",
           description:
@@ -469,6 +474,7 @@ export const content = {
         },
         {
           name: "Hermex",
+          image: "/img/projects/hermex-demo.jpg",
           profiles: ["fullstack"],
           category: "Vehicle rental",
           description:

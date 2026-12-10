@@ -38,9 +38,7 @@ export default function Projects({ text, profile }: ProjectsProps) {
           {projects.map((project, index) => (
             <Reveal className="project-card" delay={index * 90} key={project.name}>
               <div className={`project-art project-art-${index + 1}`} aria-hidden="true">
-                <span className="project-art-index">0{index + 1}</span>
-                <span className="project-art-title">{project.name}</span>
-                <span className="project-art-shape" />
+                <img src={project.image} alt="" loading="lazy" decoding="async" />
               </div>
               <div className="project-body">
                 <div className="project-meta">
