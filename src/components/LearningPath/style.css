@@ -1,0 +1,59 @@
+.learning-path-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+  gap: 18px;
+}
+
+.learning-track {
+  min-width: 0;
+  padding: clamp(18px, 2.2vw, 32px);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+}
+
+.learning-track h3 {
+  margin-bottom: 18px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--line);
+  font-size: clamp(18px, 2vw, 23px);
+  line-height: 1.25;
+}
+
+.learning-steps {
+  display: grid;
+  gap: 16px;
+  margin: 0;
+  padding-inline-start: 24px;
+  list-style-type: decimal-leading-zero;
+}
+
+.learning-steps li {
+  padding-inline-start: 4px;
+}
+
+.learning-steps li::marker {
+  color: var(--accent);
+  font-family: var(--mono);
+  font-size: 11px;
+}
+
+.learning-steps h4 {
+  margin-bottom: 4px;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.learning-steps p {
+  margin-bottom: 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+@media (max-width: 980px) {
+  .learning-path-grid {
+    grid-template-columns: 1fr;
+  }
+}

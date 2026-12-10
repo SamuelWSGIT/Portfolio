@@ -1,9 +1,11 @@
 import { useEffect, useState } from "react";
 import About from "./components/About";
+import CareerAreas from "./components/CareerAreas";
 import Footer from "./components/Footer";
 import Header from "./components/Header";
 import Hero from "./components/Hero";
 import Experience from "./components/Experience";
+import LearningPath from "./components/LearningPath";
 import Projects from "./components/Projects";
 import Resume from "./components/Resume";
 import { content } from "./data/content";
@@ -67,6 +69,8 @@ export default function App() {
         ) : (
           <Projects text={text} profile={careerProfile} />
         )}
+        <LearningPath text={text.learningPath} />
+        <CareerAreas text={text.careerAreas} />
         <Resume text={text} profile={careerProfile} />
       </main>
       <Footer text={text} />

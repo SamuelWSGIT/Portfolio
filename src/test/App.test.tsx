@@ -1,4 +1,4 @@
-import { afterEach, beforeEach, describe, expect, it } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { cleanup, fireEvent, render, screen, within } from "@testing-library/react";
 import App from "../App";
 
@@ -111,7 +111,7 @@ describe("portfolio experience", () => {
       container.querySelector(".resume-card h3")?.textContent,
     ).toBe("Desenvolvedor Full Stack Júnior");
 
-    fireEvent.click(within(profileGroup).getByRole("button", { name: "SOC" }));
+    fireEvent.click(within(profileGroup).getByRole("button", { name: "Cibersegurança - Blue Team - SOC" }));
 
     expect(container.querySelector(".hero-section")?.getAttribute("data-profile")).toBe("soc");
     expect(document.documentElement.dataset.profile).toBe("soc");
@@ -122,7 +122,7 @@ describe("portfolio experience", () => {
     expect(container.querySelectorAll(".project-card")).toHaveLength(0);
     expect(screen.getByText("Ainda não há projetos públicos de SOC ou cibersegurança.")).toBeTruthy();
     expect(container.querySelector(".portrait-caption")?.textContent).toContain(
-      "SOC · Cibersegurança · Em formação",
+      "Cibersegurança · Blue Team · SOC",
     );
     expect(container.querySelector(".focus-card strong")?.textContent).toBe(
       "Analista de SOC · Formação Alura",
@@ -184,11 +184,59 @@ describe("portfolio experience", () => {
 
     fireEvent.click(
       within(screen.getByRole("navigation", { name: "Navegação principal" })).getByRole("link", {
-        name: "Experiência profissional",
+        name: "Trilha",
       }),
     );
     expect(menuButton.getAttribute("aria-expanded")).toBe("false");
     expect(menuButton.getAttribute("aria-label")).toBe("Abrir menu");
+  });
+
+  it("shows the ordered learning path and potential roles across profiles and languages", () => {
+    render(<App />);
+
+    expect(screen.getByRole("link", { name: "Trilha" }).getAttribute("href")).toBe("#trilha");
+    expect(screen.getByRole("link", { name: "Atuação" }).getAttribute("href")).toBe("#atuacao");
+
+    const steps = within(screen.getByRole("list", { name: "Desenvolvimento web" }));
+    expect(steps.getAllByRole("heading", { level: 4 }).map((heading) => heading.textContent)).toEqual([
+      "Lógica de programação",
+      "HTML e CSS",
+      "JavaScript e Git",
+      "React e TypeScript",
+      "Back-end e integração Full Stack",
+    ]);
+
+    fireEvent.click(screen.getByRole("button", { name: "Cibersegurança - Blue Team - SOC" }));
+    expect(screen.getByRole("region", { name: "Trilha de aprendizado" })).toBeTruthy();
+    const roles = within(screen.getByRole("region", { name: "Áreas de atuação" }));
+    expect(roles.getAllByRole("article")).toHaveLength(6);
+    expect(roles.getByText("Formação em andamento")).toBeTruthy();
+
+    fireEvent.click(screen.getByRole("button", { name: "Switch to English" }));
+    expect(screen.getByRole("button", { name: "Cybersecurity - Blue Team - SOC", pressed: true })).toBeTruthy();
+    expect(screen.getByRole("list", { name: "Web development" })).toBeTruthy();
+    expect(
+      within(screen.getByRole("region", { name: "Career paths" })).getByText("Training in progress"),
+    ).toBeTruthy();
+  });
+
+  it("updates the portrait age on Samuel's birthday in Brasília", () => {
+    vi.useFakeTimers();
+    try {
+      vi.setSystemTime(new Date("2026-05-26T02:59:00Z"));
+      const { rerender } = render(<App />);
+      expect(screen.getByText("32 anos · Masculino")).toBeTruthy();
+      expect(screen.getByText("Brasília, DF", { exact: true })).toBeTruthy();
+
+      vi.setSystemTime(new Date("2026-05-26T03:00:00Z"));
+      rerender(<App />);
+      expect(screen.getByText("33 anos · Masculino")).toBeTruthy();
+
+      fireEvent.click(screen.getByRole("button", { name: "Switch to English" }));
+      expect(screen.getByText("33 years old · Male")).toBeTruthy();
+    } finally {
+      vi.useRealTimers();
+    }
   });
 
   it("provides role-specific sections with the available resume file", () => {

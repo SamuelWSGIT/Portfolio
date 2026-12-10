@@ -26,6 +26,8 @@ export default function Header({
     profile === "support"
       ? { href: "#experiencia-bbts", label: text.nav.experience }
       : { href: "#projetos", label: text.nav.projects },
+    { href: "#trilha", label: text.nav.learningPath },
+    { href: "#atuacao", label: text.nav.careerAreas },
     { href: "#curriculos", label: text.nav.resume },
     { href: "#contato", label: text.nav.contact },
   ];

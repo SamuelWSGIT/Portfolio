@@ -8,6 +8,13 @@ const portraitImages: Record<CareerProfile, string> = {
   fullstack: "/img/samuel-tech-portrait-fullstack.webp",
   soc: "/img/samuel-tech-portrait-soc.webp",
 };
+const birthDate = { year: 1993, month: 5, day: 26 };
+const birthdayCalendar = new Intl.DateTimeFormat("en-US", {
+  timeZone: "America/Sao_Paulo",
+  year: "numeric",
+  month: "numeric",
+  day: "numeric",
+});
 
 interface HeroProps {
   text: PortfolioContent;
@@ -15,9 +22,20 @@ interface HeroProps {
   onProfileChange: (profile: CareerProfile) => void;
 }
 
+function getCurrentAge() {
+  const dateParts = birthdayCalendar.formatToParts(new Date());
+  const year = Number(dateParts.find((part) => part.type === "year")?.value);
+  const month = Number(dateParts.find((part) => part.type === "month")?.value);
+  const day = Number(dateParts.find((part) => part.type === "day")?.value);
+  const beforeBirthday = month < birthDate.month || (month === birthDate.month && day < birthDate.day);
+
+  return year - birthDate.year - Number(beforeBirthday);
+}
+
 export default function Hero({ text, profile, onProfileChange }: HeroProps) {
   const selectedProfile = text.hero.profiles[profile];
   const selectedResume = text.resume.roles.find((role) => role.id === profile);
+  const details = text.hero.portraitDetails;
 
   return (
     <section className="hero-section section-shell" id="inicio" data-profile={profile}>
@@ -93,6 +111,17 @@ export default function Hero({ text, profile, onProfileChange }: HeroProps) {
             decoding="async"
           />
           <span className="portrait-tint" aria-hidden="true" />
+          <div className="portrait-details">
+            <div className="portrait-detail-card portrait-identity">
+              <span className="focus-label">{details.nameLabel}</span>
+              <strong>Samuel Almeida</strong>
+              <span className="portrait-detail-meta">{getCurrentAge()} {details.years} · {details.gender}</span>
+            </div>
+            <div className="portrait-detail-card portrait-location">
+              <span className="focus-label">{details.cityLabel}</span>
+              <strong>{details.city}</strong>
+            </div>
+          </div>
           <div className="portrait-caption">
             <span className="caption-dot" />
             {selectedProfile.imageKeywords}

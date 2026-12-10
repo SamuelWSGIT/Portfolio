@@ -203,17 +203,37 @@
   transition: background 250ms ease;
 }
 
-.portrait-caption, .focus-card {
+.portrait-caption, .focus-card, .portrait-detail-card {
   position: absolute;
   z-index: 2;
-  border: 1px solid var(--line);
+  border: 1px solid color-mix(in srgb, var(--career-accent) 40%, var(--line));
   background: color-mix(in srgb, var(--surface) 88%, transparent);
   box-shadow: var(--shadow);
   backdrop-filter: blur(14px);
 }
 
-.portrait-caption, .focus-card {
-  border-color: color-mix(in srgb, var(--career-accent) 40%, var(--line));
+.portrait-detail-card {
+  display: grid;
+  max-width: 48%;
+  gap: 3px;
+  padding: 9px 13px;
+  border-radius: 6px;
+}
+
+.portrait-identity {
+  top: 32%;
+  left: -5%;
+}
+
+.portrait-location {
+  top: 2%;
+  right: -6%;
+}
+
+.portrait-detail-meta {
+  color: var(--muted-strong);
+  font-size: 11px;
+  line-height: 1.45;
 }
 
 .portrait-caption {
@@ -253,7 +273,7 @@
   letter-spacing: 0.08em;
 }
 
-.focus-card strong {
+.focus-card strong, .portrait-detail-card strong {
   font-size: 12px;
   line-height: 1.45;
 }
@@ -325,12 +345,31 @@
     right: 12px;
     bottom: 31%;
   }
+
+  .portrait-details {
+    position: absolute;
+    z-index: 3;
+    top: 0;
+    right: 4px;
+    left: 4px;
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    gap: 8px;
+    transform: translateY(-45%);
+  }
+
+  .portrait-detail-card {
+    position: static;
+    max-width: none;
+  }
 }
 
 @media (max-width: 720px) {
 
   .hero-section {
     grid-template-columns: 1fr;
+    padding-block-end: 40px;
   }
 
   .hero-copy {
@@ -361,8 +400,9 @@
   }
 
   .interest-strip {
-    bottom: 32px;
+    position: static;
     gap: 8px;
+    margin-top: 28px;
   }
 
   .interest-tags {
@@ -391,6 +431,10 @@
     bottom: 31%;
     padding: 10px;
     font-size: 8px;
+  }
+
+  .portrait-detail-card {
+    padding: 7px 9px;
   }
 
   .focus-card {
