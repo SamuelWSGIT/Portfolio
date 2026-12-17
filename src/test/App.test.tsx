@@ -27,7 +27,7 @@ describe("portfolio experience", () => {
       "Suporte técnico · Infraestrutura",
     );
     expect(container.querySelector(".portrait-image")?.getAttribute("src")).toBe(
-      "/img/samuel-tech-portrait.webp",
+      "/img/samuel-tech-portrait-generated.png",
     );
     expect(screen.getByRole("button", { name: "Suporte", pressed: true })).toBeTruthy();
     expect(container.querySelectorAll(".hero-actions .button")).toHaveLength(1);
@@ -93,7 +93,7 @@ describe("portfolio experience", () => {
       true,
     );
     expect(container.querySelector(".portrait-image")?.getAttribute("src")).toBe(
-      "/img/samuel-tech-portrait-fullstack.webp",
+      "/img/samuel-tech-portrait-fullstack-generated.png",
     );
     expect(container.querySelectorAll(".project-card")).toHaveLength(3);
     expect(container.querySelector("#experiencia-bbts")).toBeNull();
@@ -116,7 +116,7 @@ describe("portfolio experience", () => {
     expect(container.querySelector(".hero-section")?.getAttribute("data-profile")).toBe("soc");
     expect(document.documentElement.dataset.profile).toBe("soc");
     expect(container.querySelector(".portrait-image")?.getAttribute("src")).toBe(
-      "/img/samuel-tech-portrait-soc.webp",
+      "/img/samuel-tech-portrait-soc-generated.png",
     );
     expect(container.querySelector("#projetos")).not.toBeNull();
     expect(container.querySelectorAll(".project-card")).toHaveLength(0);

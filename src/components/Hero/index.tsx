@@ -4,9 +4,9 @@ import type { CareerProfile, PortfolioContent } from "../../data/content";
 
 const profileOptions: CareerProfile[] = ["support", "fullstack", "soc"];
 const portraitImages: Record<CareerProfile, string> = {
-  support: "/img/samuel-tech-portrait.webp",
-  fullstack: "/img/samuel-tech-portrait-fullstack.webp",
-  soc: "/img/samuel-tech-portrait-soc.webp",
+  support: "/img/samuel-tech-portrait-generated.png",
+  fullstack: "/img/samuel-tech-portrait-fullstack-generated.png",
+  soc: "/img/samuel-tech-portrait-soc-generated.png",
 };
 const birthDate = { year: 1993, month: 5, day: 26 };
 const birthdayCalendar = new Intl.DateTimeFormat("en-US", {

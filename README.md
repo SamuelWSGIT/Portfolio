@@ -46,9 +46,9 @@ src/
 public/
   curriculos/             # PDFs direcionados para Suporte e Full Stack
   img/
-    samuel-tech-portrait.webp # Retrato do hero para Suporte
-    samuel-tech-portrait-fullstack.webp
-    samuel-tech-portrait-soc.webp
+    samuel-tech-portrait-generated.png # Retratos do hero por perfil profissional
+    samuel-tech-portrait-fullstack-generated.png
+    samuel-tech-portrait-soc-generated.png
     samuel-profile.webp       # Foto do perfil, otimizada para web
     projects/                 # Capturas de demonstração dos projetos
       gamerflow-demo.jpg
