@@ -41,7 +41,7 @@ describe("portfolio experience", () => {
     ).toBeTruthy();
     expect(
       screen.getByRole("img", { name: "Foto de Samuel Almeida, profissional de tecnologia." }).getAttribute("src"),
-    ).toBe("/img/samuel-profile.webp");
+    ).toBe("/img/samuel-profile-about.jpeg");
     expect(
       screen.getByLabelText(
         "Interesses que me movem: Tecnologia, Programação, Informática, Jogos, Cibersegurança",

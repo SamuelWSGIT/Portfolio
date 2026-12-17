@@ -49,7 +49,7 @@ public/
     samuel-tech-portrait-generated.png # Retratos do hero por perfil profissional
     samuel-tech-portrait-fullstack-generated.png
     samuel-tech-portrait-soc-generated.png
-    samuel-profile.webp       # Foto do perfil, otimizada para web
+    samuel-profile-about.jpeg # Foto do cartão "Por trás da tecnologia"
     projects/                 # Capturas de demonstração dos projetos
       gamerflow-demo.jpg
       neon-focus-demo.jpg

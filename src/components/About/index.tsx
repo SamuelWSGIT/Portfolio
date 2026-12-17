@@ -19,10 +19,10 @@ export default function About({ text }: AboutProps) {
         </Reveal>
         <Reveal className="about-profile-card" delay={90}>
           <img
-            src="/img/samuel-profile.webp"
+            src="/img/samuel-profile-about.jpeg"
             alt={text.about.portraitAlt}
-            width={804}
-            height={804}
+            width={536}
+            height={536}
             loading="lazy"
             decoding="async"
           />
