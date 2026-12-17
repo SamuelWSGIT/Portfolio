@@ -102,7 +102,7 @@ describe("portfolio experience", () => {
       "React · TypeScript · APIs REST",
     );
     expect(container.querySelector(".focus-card strong")?.textContent).toBe(
-      "Desenvolvimento web · React · TypeScript",
+      "Dev Full Stack",
     );
     expect(container.querySelector(".resume-card .resume-download")?.getAttribute("href")).toBe(
       "/curriculos/Samuel-Almeida-Full-Stack.pdf",

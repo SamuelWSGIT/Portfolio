@@ -35,7 +35,7 @@
   margin-bottom: 24px;
   color: var(--accent);
   font-family: var(--mono);
-  font-size: 11px;
+  font-size: 15px;
 }
 
 .support-experience-card h3 {
@@ -56,7 +56,7 @@
   position: relative;
   padding-left: 14px;
   color: var(--muted);
-  font-size: 13px;
+  font-size: 16px;
   line-height: 1.75;
 }
 

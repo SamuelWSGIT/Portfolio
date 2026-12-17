@@ -83,7 +83,7 @@
   border-top: 1px solid var(--line);
   color: var(--muted);
   font-family: var(--mono);
-  font-size: 10px;
+  font-size: 15px;
 }
 
 .footer-bottom a {

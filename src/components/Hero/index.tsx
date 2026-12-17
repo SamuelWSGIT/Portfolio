@@ -111,25 +111,25 @@ export default function Hero({ text, profile, onProfileChange }: HeroProps) {
             decoding="async"
           />
           <span className="portrait-tint" aria-hidden="true" />
-          <div className="portrait-details">
-            <div className="portrait-detail-card portrait-identity">
-              <span className="focus-label">{details.nameLabel}</span>
-              <strong>Samuel Almeida</strong>
-              <span className="portrait-detail-meta">{getCurrentAge()} {details.years} · {details.gender}</span>
-            </div>
-            <div className="portrait-detail-card portrait-location">
-              <span className="focus-label">{details.cityLabel}</span>
-              <strong>{details.city}</strong>
-            </div>
+        </div>
+        <div className="portrait-details">
+          <div className="portrait-detail-card portrait-identity">
+            <span className="focus-label">{details.nameLabel}</span>
+            <strong>Samuel Almeida</strong>
+            <span className="portrait-detail-meta">{getCurrentAge()} {details.years} · {details.gender}</span>
           </div>
-          <div className="portrait-caption">
-            <span className="caption-dot" />
-            {selectedProfile.imageKeywords}
+          <div className="portrait-detail-card portrait-location">
+            <span className="focus-label">{details.cityLabel}</span>
+            <strong>{details.city}</strong>
           </div>
-          <div className="focus-card">
-            <span className="focus-label">{text.hero.focus}</span>
-            <strong>{selectedProfile.knowledge}</strong>
-          </div>
+        </div>
+        <div className="portrait-caption">
+          <span className="caption-dot" />
+          {selectedProfile.imageKeywords}
+        </div>
+        <div className="focus-card">
+          <span className="focus-label">{text.hero.focus}</span>
+          <strong>{selectedProfile.knowledge}</strong>
         </div>
       </Reveal>
 

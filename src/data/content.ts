@@ -36,7 +36,7 @@ export const content = {
           intro:
             "Desenvolvo projetos web com React e TypeScript e concluí a carreira Full Stack da Alura, incluindo conteúdos de back-end.",
           imageKeywords: "React · TypeScript · APIs REST",
-          knowledge: "Desenvolvimento web · React · TypeScript",
+          knowledge: "Dev Full Stack",
           resumeAction: "Baixar currículo Full Stack",
         },
         soc: {
@@ -443,7 +443,7 @@ export const content = {
           intro:
             "I build web projects with React and TypeScript and completed Alura's Full Stack learning path, including backend content.",
           imageKeywords: "React · TypeScript · REST APIs",
-          knowledge: "Web development · React · TypeScript",
+          knowledge: "Full Stack Dev",
           resumeAction: "Download Full Stack resume",
         },
         soc: {

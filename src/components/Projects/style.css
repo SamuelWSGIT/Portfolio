@@ -5,7 +5,7 @@
 .text-link, .project-links a {
   color: var(--muted-strong);
   font-family: var(--mono);
-  font-size: 11px;
+  font-size: 15px;
   transition: color 160ms ease;
 }
 
@@ -70,7 +70,7 @@
   max-width: 650px;
   margin: 0;
   color: var(--muted);
-  font-size: 14px;
+  font-size: 16px;
   line-height: 1.75;
 }
 
@@ -128,7 +128,7 @@
   gap: 12px;
   color: var(--muted);
   font-family: var(--mono);
-  font-size: 9px;
+  font-size: 15px;
   letter-spacing: 0.04em;
   text-transform: uppercase;
 }
@@ -147,7 +147,7 @@
   min-height: 78px;
   margin-bottom: 20px;
   color: var(--muted);
-  font-size: 13px;
+  font-size: 16px;
   line-height: 1.75;
 }
 
@@ -166,7 +166,7 @@
   border-radius: 4px;
   color: var(--muted-strong);
   font-family: var(--mono);
-  font-size: 9px;
+  font-size: 15px;
 }
 
 .project-links {

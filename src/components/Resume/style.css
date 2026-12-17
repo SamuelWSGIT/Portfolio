@@ -1,7 +1,7 @@
 .resume-number {
   color: var(--accent);
   font-family: var(--mono);
-  font-size: 11px;
+  font-size: 15px;
 }
 
 .resume-grid {
@@ -44,14 +44,14 @@
   border-radius: 4px;
   color: var(--accent);
   font-family: var(--mono);
-  font-size: 9px;
+  font-size: 15px;
 }
 
 .resume-tag {
   margin-bottom: 9px;
   color: var(--accent);
   font-family: var(--mono);
-  font-size: 9px;
+  font-size: 15px;
   letter-spacing: 0.05em;
   text-transform: uppercase;
 }
@@ -65,7 +65,7 @@
 .resume-card > p {
   margin-bottom: 24px;
   color: var(--muted);
-  font-size: 13px;
+  font-size: 15px;
   line-height: 1.75;
 }
 
@@ -88,7 +88,7 @@
   border-radius: 4px;
   color: var(--muted-strong);
   font-family: var(--mono);
-  font-size: 9px;
+  font-size: 15px;
   line-height: 1.4;
 }
 
@@ -98,7 +98,7 @@
   padding-top: 17px;
   border-top: 1px solid var(--line);
   color: var(--accent);
-  font-size: 12px;
+  font-size: 15px;
   font-weight: 700;
 }
 
@@ -111,7 +111,7 @@
   padding-top: 17px;
   border-top: 1px solid var(--line);
   color: var(--text);
-  font-size: 12px;
+  font-size: 15px;
   font-weight: 700;
   transition: color 160ms ease;
 }
@@ -129,7 +129,7 @@
   margin: 16px 0 0;
   color: var(--muted);
   font-family: var(--mono);
-  font-size: 10px;
+  font-size: 15px;
 }
 
 @media (max-width: 720px) {
